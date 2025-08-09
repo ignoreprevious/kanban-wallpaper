@@ -1,0 +1,10 @@
+# Kanban Wallpaper Requirements
+# Python 3.8+ required
+
+# Core dependencies
+Pillow>=10.0.0      # Image processing and manipulation
+pystray>=0.19.5     # System tray integration
+
+# Optional: Windows-specific for enhanced file permissions
+# Uncomment if you want stronger Windows file security
+# pywin32>=306 ; sys_platform == 'win32'

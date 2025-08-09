@@ -1,0 +1,192 @@
+# ========================================
+# Kanban Wallpaper - Git Ignore File
+# ========================================
+
+# ---- Application Data (User-specific) ----
+# These files are created by the app and should never be committed
+kanban_data.json
+kanban_wallpaper.png
+kanban_wallpaper.bmp
+backups/
+*.backup.json
+*_backup_*.json
+
+# ---- Python ----
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# C extensions
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+.env
+venv.bak/
+virtualenv/
+.Python
+pip-selfcheck.json
+
+# ---- PyInstaller / Build Outputs ----
+# Usually these are placed in dist/ and build/
+*.spec
+build/
+dist/
+*.exe
+*.msi
+*.app
+*.dmg
+KanbanWallpaper.exe
+kanban_wallpaper.exe
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ---- Testing ----
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.hypothesis/
+
+# ---- IDEs and Editors ----
+# Visual Studio Code
+.vscode/
+*.code-workspace
+.history/
+
+# PyCharm
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*.swn
+.*.swp
+*~
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# Notepad++
+*.bak
+
+# ---- Operating System Files ----
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+*.stackdump
+[Dd]esktop.ini
+
+# macOS
+.DS_Store
+.DS_Store?
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+Icon
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Linux
+.directory
+.Trash-*
+.nfs*
+
+# ---- Documentation ----
+# Sphinx documentation
+docs/_build/
+doc/_build/
+
+# ---- Package Management ----
+# Distribution / packaging
+.Python
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyPI
+.pypirc
+
+# ---- Security / Secrets ----
+# Never commit these
+*.key
+*.pem
+*.cer
+*.pfx
+.env
+.env.local
+.env.*.local
+secrets.json
+config.secret.json
+
+# ---- Temporary Files ----
+*.tmp
+*.temp
+*.log
+*.pid
+*.seed
+*.pid.lock
+tmp/
+temp/
+
+# ---- Project-specific ----
+# Test files created during development
+test_*.json
+test_*.png
+debug_*.txt
+*.test.json
+*.test.png
+
+# AppData folder (if testing locally)
+AppData/
+%APPDATA%/KanbanWallpaper/
+
+# Any local configuration
+local_config.json
+dev_settings.json
